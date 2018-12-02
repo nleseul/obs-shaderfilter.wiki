@@ -1,4 +1,4 @@
-(Submitted by [@Andersama](https://github.com/Andersama) in [#2](https://github.com/nleseul/obs-shaderfilter/pull2).)
+(Submitted by [@Andersama](https://github.com/Andersama) in [#4](https://github.com/nleseul/obs-shaderfilter/pull4).)
 
 ```HLSL
 //
